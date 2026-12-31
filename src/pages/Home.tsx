@@ -148,27 +148,38 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ABOUT SECTION */}
-      <section className="section about-section center">
-        <div className="container narrow">
-          <span className="eyebrow">WELCOME TO QURVIA</span>
+    {/* ABOUT SECTION */}
+<section className="section about-section">
+  <div className="container about-grid">
 
-          <h2>
-            A Meaningful Journey Towards Understanding the Quran
-          </h2>
+    <div className="about-image">
+      <img
+        src="/images/quran-child.jpg"
+        alt="A child reading the Holy Quran"
+      />
+    </div>
 
-          <p>
-            Qurvia International Quran Academy provides personalized online
-            Quran education for children and adults. Our aim is to make Quran
-            learning simple, accessible and meaningful through individual
-            attention and a supportive learning environment.
-          </p>
+    <div className="about-content">
+      <span className="eyebrow">WELCOME TO QURVIA</span>
 
-          <Link to="/about" className="text-link">
-            Discover Our Story <ArrowRight size={16} />
-          </Link>
-        </div>
-      </section>
+      <h2>
+        A Meaningful Journey Towards Understanding the Quran
+      </h2>
+
+      <p>
+        Qurvia International Quran Academy provides personalized online
+        Quran education for children and adults. Our aim is to make Quran
+        learning simple, accessible and meaningful through individual
+        attention and a supportive learning environment.
+      </p>
+
+      <Link to="/about" className="text-link">
+        Discover Our Story <ArrowRight size={16} />
+      </Link>
+    </div>
+
+  </div>
+</section>
 
       {/* WHY CHOOSE QURVIA */}
       <section className="section benefits-section center">
@@ -241,14 +252,10 @@ const Home = () => {
               return (
                 <div className="home-course-card" key={course.number}>
                   <div className="home-course-top">
-                    <span className="home-course-number">
-                      {course.number}
-                    </span>
-
                     <span className="home-course-icon">
-                      <Icon size={24} />
+                        <Icon size={28} strokeWidth={1.8} />
                     </span>
-                  </div>
+                    </div>
 
                   <span className="home-course-level">
                     {course.level}

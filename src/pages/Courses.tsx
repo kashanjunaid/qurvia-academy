@@ -79,8 +79,8 @@ const Courses = () => {
       <main className="courses-page">
         <section className="courses-hero">
           <div className="container">
-            <span className="section-tag">OUR COURSES</span>
-            <h1>Learn the Quran with <span>Confidence & Understanding</span></h1>
+            <span className="eyebrow light-eyebrow">OUR COURSES</span>
+            <h1>Learn the Quran with Confidence & Understanding</h1>
             <p>
               Personalized online Quran classes for children and adults,
               designed to support every stage of your learning journey.
