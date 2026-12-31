@@ -9,7 +9,7 @@ import {
   CheckCircle2,
   Users,
   Heart,
-  Video,
+  
   MessageCircle,
   BookMarked,
   Award,
