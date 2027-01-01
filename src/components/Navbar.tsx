@@ -27,11 +27,12 @@ const Navbar = () => {
   }, []);
 
   const links = [
-    { label: "Home", path: "/" },
-    { label: "About Us", path: "/about" },
-    { label: "Courses", path: "/courses" },
-    { label: "Pricing", path: "/pricing" },
-    { label: "Contact", path: "/contact" },
+  { label: "Home", path: "/" },
+  { label: "About Us", path: "/about" },
+  { label: "Courses", path: "/courses" },
+  { label: "Teachers", path: "/teachers" },
+  { label: "Pricing", path: "/pricing" },
+  { label: "Contact", path: "/contact" },
   ];
 
   return (

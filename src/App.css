@@ -2548,3 +2548,272 @@ button {
     font-size: 27px;
   }
 }
+/* HOME TEACHERS SECTION */
+
+.teachers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.teacher-card {
+  background: white;
+  border: 1px solid #e8e5dc;
+  border-radius: 16px;
+  padding: 28px 22px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.teacher-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(16, 54, 41, 0.09);
+}
+
+.teacher-avatar {
+  width: 95px;
+  height: 95px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: var(--soft-cream);
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--gold);
+}
+
+.teacher-card h3 {
+  color: var(--green);
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.teacher-card span {
+  display: block;
+  color: #b08d43;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 13px;
+}
+
+.teacher-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.teachers-view-all {
+  margin-top: 30px;
+}
+
+@media (max-width: 700px) {
+  .teachers-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .teacher-card {
+    padding: 25px 20px;
+  }
+}
+
+/* TEACHERS PAGE */
+
+.teachers-hero {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.teachers-hero > span {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.teachers-hero h1 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.teachers-hero p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #e2e9e4;
+}
+
+.teachers-page-intro {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.teachers-page-intro h2 {
+  color: var(--green);
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.teachers-page-intro p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.teachers-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.teacher-profile-card {
+  background: white;
+  border: 1px solid #e8e5dc;
+  border-radius: 16px;
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(16, 54, 41, 0.04);
+}
+
+.teacher-profile-icon {
+  width: 105px;
+  height: 105px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--green);
+  background: var(--soft-cream);
+  border: 2px solid var(--gold);
+}
+
+.teacher-profile-number {
+  color: #ad8c48;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.teacher-profile-card h3 {
+  color: var(--green);
+  font-size: 21px;
+  margin: 10px 0 5px;
+}
+
+.teacher-profile-card h4 {
+  color: #ad8c48;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.teacher-profile-info {
+  margin: 20px 0;
+  padding: 15px 0;
+  border-top: 1px solid #eeeae1;
+  border-bottom: 1px solid #eeeae1;
+}
+
+.teacher-profile-info p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  margin: 8px 0;
+}
+
+.teacher-profile-info svg {
+  color: var(--green);
+  flex-shrink: 0;
+}
+
+.teacher-profile-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 88px;
+}
+
+.teacher-subjects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.teacher-subjects span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 9px;
+  border-radius: 20px;
+  background: var(--soft-cream);
+  color: var(--green);
+  font-size: 11px;
+}
+
+.teacher-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.teachers-page-cta {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.teachers-page-cta h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.teachers-page-cta p {
+  color: #e2e9e4;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 900px) {
+  .teachers-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .teachers-hero {
+    padding: 55px 20px;
+  }
+
+  .teachers-hero h1 {
+    font-size: 30px;
+  }
+
+  .teachers-page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teachers-page-intro h2 {
+    font-size: 26px;
+  }
+
+  .teachers-page-cta h2 {
+    font-size: 25px;
+  }
+}

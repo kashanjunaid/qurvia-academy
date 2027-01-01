@@ -246,7 +246,7 @@ const Home = () => {
           </p>
 
           <div className="home-courses-grid">
-            {courses.map((course) => {
+            {courses.slice(0, 3).map((course) => {
               const Icon = course.icon;
 
               return (
@@ -326,45 +326,65 @@ const Home = () => {
       </section>
 
       {/* TEACHER SECTION */}
-      <section className="section teacher-section center">
-        <div className="container">
-          <div className="teacher-icon">
-            <GraduationCap size={55} />
-          </div>
+      {/* TEACHERS SECTION */}
+<section className="section teacher-section center">
+  <div className="container">
+    <span className="eyebrow">MEET OUR TEACHERS</span>
 
-          <span className="eyebrow">MEET YOUR TEACHER</span>
+    <h2>Learn from Dedicated Quran Teachers</h2>
 
-          <h2>Personal Guidance for Your Quran Journey</h2>
+    <p className="section-intro">
+      Meet our experienced teaching team, committed to making
+      Quran learning easy, meaningful and enjoyable.
+    </p>
 
-          <p>
-            Learn directly from a dedicated Quran teacher who focuses on
-            your individual progress, understanding and confidence.
-          </p>
+    <div className="teachers-grid">
 
-          <ul className="teacher-list">
-            <li>
-              <CheckCircle2 size={17} />
-              Personalized learning approach
-            </li>
-            <li>
-              <CheckCircle2 size={17} />
-              Lessons for children and adults
-            </li>
-            <li>
-              <CheckCircle2 size={17} />
-              Supportive learning environment
-            </li>
-            <li>
-              <CheckCircle2 size={17} />
-              Flexible online classes
-            </li>
-          </ul>
-
-          <Link to="/about" className="text-link">
-            Know More About Your Teacher <ArrowRight size={16} />
-          </Link>
+      <div className="teacher-card">
+        <div className="teacher-avatar">
+          <GraduationCap size={48} />
         </div>
-      </section>
+        <h3>Ustadha Ayesha</h3>
+        <span>Quran & Tajweed Teacher</span>
+        <p>
+          Specializing in Quran recitation, Tajweed rules
+          and beginner-level Quran education.
+        </p>
+      </div>
+
+      <div className="teacher-card">
+        <div className="teacher-avatar">
+          <GraduationCap size={48} />
+        </div>
+        <h3>Ustadh Muhammad</h3>
+        <span>Quran & Hifz Teacher</span>
+        <p>
+          Focused on Quran memorization, revision
+          and improving recitation skills.
+        </p>
+      </div>
+
+      <div className="teacher-card">
+        <div className="teacher-avatar">
+          <GraduationCap size={48} />
+        </div>
+        <h3>Ustadha Fatima</h3>
+        <span>Quran & Islamic Studies Teacher</span>
+        <p>
+          Helping children and adults develop
+          Quran reading and understanding skills.
+        </p>
+      </div>
+
+    </div>
+
+    <div className="teachers-view-all">
+      <Link to="/teachers" className="green-button">
+        View All Teachers <ArrowRight size={16} />
+      </Link>
+    </div>
+  </div>
+</section>
 
       {/* FREE TRIAL SECTION */}
       <section className="section trial-section center">
