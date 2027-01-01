@@ -6,7 +6,6 @@ import {
   Globe,
   Star,
   ArrowRight,
-  CheckCircle2,
   Users,
   Heart,
   
